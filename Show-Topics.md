@@ -3,3 +3,4 @@
 * Stop shaving yaks and just do things. Why is that so hard?
 * "Maybe I'm not terrible"
 * Talking to devices.
+* Acquired tastes and the road to snobbery (coffee, tea, whiskey, typography)
