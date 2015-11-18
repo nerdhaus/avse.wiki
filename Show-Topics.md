@@ -4,3 +4,4 @@
 * "Maybe I'm not terrible"
 * Talking to devices.
 * Acquired tastes and the road to snobbery (coffee, tea, whiskey, typography)
+* The value of expertise (or why I feel good paying for things)
