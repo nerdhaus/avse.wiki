@@ -1,15 +1,9 @@
 # What is AVSE?
 
-It's a web site about gear for geeks that care. That covers a lot of ground, obviously, but some examples include:
+A weekly podcast that focuses on a particular topic that *matters* to the hosts. Topics should emphasize lessons that the hosts have learned or are learning about life, hard-won experience, reflection, and *generally* positive themes.
 
-- iPhone cases
-- home and small office network infrastructure
-- audio equipment
-- camera and lens fetishism
-- luggage and travel bags
-- IDEs and development workflow tools
-- Personal archiving solutions
-
-There's an irregularly published podcast, and individual blog posts. The tone is casual and friendly, but reflective. Ideally, there's a lot of cross-talk between the different contributor's posts. Emphasis is *not* on gear fetishism for its own sake, but on the underlying lifestyle needs and the ongoing process of personal/workflow optimization geeks are fond of.
-
-Detail obsession is encouraged. Reflection about the bigger place that devices have in our lives is absolutely welcome. Wry humor, also excellent.
+* Every show is less than 30 minutes long.
+* Every show has three segments: light introduction, discussion of the topic, and the sharing of "cool things discovered on the internet" in the past week.
+  * The introduction should only be a few minutes long, and provides a chance to briefly introduce the show and the hosts, then frame the primary show topic.
+  * It should be possible to summarize the primary show topic in Friends episode style. i.e., "The one about getting old," or "The one about collecting computer bags," or "The one about making new friends."
+  * The "cool things discovered" segment gives each host a chance to share one cool thing they've found. A web site, an article, a song or band, a book, a game, a piece of software or a gadget, a television show, etc. This segment should only be a few minutes long, and should conclude with a sign-out and a call to tune in next week.
